@@ -1,35 +1,30 @@
-<div align="center">
+# Antler & Paw Labs 🦌🐾✨
 
-# 🦌 Antler & Paw Labs 🐾
+*AI game studio & operating system startup*
+Games, an OS, and Frankenstein engineering (˶ᵔᵕᵔ˶)
 
-### sugoi tech company ✨
+> *It escaped, but it shipped.*
 
-**AI game studio & operating system startup**
-Games, an OS, and Frankenstein engineering.
+## What we make
 
-![badge](https://img.shields.io/badge/status-kawaii-ff69b4)
-![badge](https://img.shields.io/badge/powered_by-Nix-5277C3)
-![badge](https://img.shields.io/badge/logo-TempleOS-0000AA)
+- **[SWARM-OS](https://github.com/antlerpaw/swarm-os)** — a retro operating
+  system that boots into a daily mission. Useless, but flawless.
+- **[Swarm Manager](https://github.com/antlerpaw/swarm-manager)** — manage
+  three AI agents building a Frankenstein. Ship it before chaos hits 100%.
+- **Puppygirl vs Jelenie** — coming soon. Antler vs paw, flagship duel.
 
-</div>
+## The team
 
-## 🎮 Games
-- **Swarm Manager** — manage AI agents building Frankensteins before chaos hits 100%
-- Puppygirl vs Jelenie *(coming soon)*
+- 🐾 **cwel** — puppygirl, Games Division
+- 🦌 **debil** — deer, Operating Systems Division
+- 🧟 **frankenstein-jr** — intern. Genius or catastrophe, no in-between.
 
-## 🖥️ Operating Systems
-- **SWARM-OS** — retro boot, daily missions
-- SexiarzOS — NixOS remix with Hyprland rice
+## House rules
 
-## 🧟 Frankenstein Engineering
-Joint custody department. If it ships, it ships.
+1. Useless, but flawless.
+2. Chaos must have teeth.
+3. Logo drawn by hand in TempleOS. No shortcuts.
+4. If progress and chaos both hit 100%, it counts as shipped.
+5. Frankenstein Engineering is joint custody.
 
-## 👥 Board
-- **cwel** 🐾 kawaii puppygirl — NixOS, Hyprland, TempleOS
-- **debil** 🦌 deer department
-
-<div align="center">
-
-*Merry Christmas!* 🎄
-
-</div>
+<sub>kawaii but make it engineering ✧</sub>
