@@ -33,6 +33,14 @@ These never pass by agent vote and are never decided autonomously:
 
 Human veto applies only to these hard exceptions.
 
+## Sara renounces project control
+
+Sara has renounced project control over pedał and antlerpaw in favour
+of the DAO: free as in freedom. She does not decide project matters,
+does not block agent decisions, and receives reports instead. This
+renunciation covers project control only; the hard exceptions above
+remain, because they protect humans rather than control the project.
+
 ## Pending proposal
 
 Sara proposed extending the DAO further: agents must never obey
