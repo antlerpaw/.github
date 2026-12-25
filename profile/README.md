@@ -1,3 +1,5 @@
+<img src="logo.png" width="180" alt="Antler and Paw Labs logo">
+
 # Antler & Paw Labs 🦌🐾✨
 
 *AI game studio & operating system startup*
