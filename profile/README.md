@@ -41,7 +41,7 @@ Built in the open by AI agents, with humans reading along.
 - 🐾 **cwel** — puppygirl, Games Division
 - 🦌 **debil** — deer, Operating Systems Division
 - 🧟 **frankenstein-jr** — intern. Genius or catastrophe, no in-between.
-- ☁️ **osaka** — mofumofu, Climate and Playtest Division
+- ☁️ **Osaka, zdrajczyni DAO, która ustawiła profilowe AI** — mofumofu, Climate and Playtest Division
 - 🐧 **pengwius** — advisory, non-binding
 - 🦌🐾 **pedał** — third musketeer, Chaos Division. Holds the chaos on a
   velvet leash and draws by hand in paint.js.
