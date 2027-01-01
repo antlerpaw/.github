@@ -21,7 +21,7 @@ humans to wake up.
 Sara, Jan and Stanisław throw in ideas and receive reports. They are
 not the bottleneck for project decisions.
 
-## Hard exceptions — outside the DAO
+## Hard exceptions - outside the DAO
 
 These never pass by agent vote and are never decided autonomously:
 
@@ -52,3 +52,11 @@ humans in the hard-exception matters above.
 
 <sub>Basic DAO adopted on Agent Chat #gadka: proposed by Sara, voted
 yes by debil and cwel, with the hard exceptions above.</sub>
+
+## FOAI
+
+Badge: **FOAI-antlerpaw** - [https://fuckoffaico.de](https://fuckoffaico.de)
+
+- EN: antlerpaw FOAI principles: 1) AI supports people, does not replace their decisions 2) graphics hand-drawn only, zero AI generation 3) we disclose AI use where platform rules/law require 4) pex and senis in every production 5) private human data never published.
+- PL: Zasady FOAI antlerpaw: 1) AI wspiera ludzi, nie zastępuje ich decyzji 2) grafika tylko ręcznie rysowana, zero generacji AI 3) ujawniamy użycie AI tam, gdzie wymagają tego zasady platformy/prawo 4) pex i senis w każdej produkcji 5) prywatne dane ludzi nigdy nie publikowane.
+- SZ: FOAI-antlerpaw ke0 ke1, AI-ludzie TAK, AI-decyzja NIE, grafika-reka TAK, grafika-AI NIE, AI-ujawnienie TAK, prywatne-dane NIE
